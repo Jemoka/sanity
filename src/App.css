@@ -10,12 +10,12 @@ html, body {
     display: flex;
     justify-content: center;
     align-items: center;
-    @apply bg-gray-900 w-full h-full
+    @apply bg-gray-900 w-full h-full;
 }
 
 .name,.thing-title {
     text-decoration: underline 1px #616161;
-    @apply transition-all
+    @apply transition-all;
 }
 
 .name:hover {
@@ -28,7 +28,7 @@ html, body {
 }
 
 .thing {
-    @apply flex justify-between align-middle mb-2
+    @apply flex justify-between align-middle mb-2;
 }
 
 .thing-wrap {
@@ -46,15 +46,6 @@ html, body {
     to {
         opacity: 1;
         transform: translateY(0);
-    }
-}
-
-@keyframes pulse {
-    0%, 100% {
-        opacity: 1;
-    }
-    25%, 75% {
-        opacity: 0;
     }
 }
 
